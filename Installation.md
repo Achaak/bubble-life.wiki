@@ -1,9 +1,10 @@
-# First installation
+# Requirements
 Download and install the latest Node.js version.
 ```bash
 sudo apt install -y nodejs
 ```
 
+# First installation
 Clone the repository.
 ```bash
 git clone https://github.com/Achaak/bubble-life
