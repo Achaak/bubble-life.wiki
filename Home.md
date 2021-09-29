@@ -1,4 +1,4 @@
-# Bubble-Life 
+# Presentation
 Bubble-life is a customizable and interactive interface.
 The app revolves around the life of your Bubble.
 This will make its life and will interact with the installed modules.
