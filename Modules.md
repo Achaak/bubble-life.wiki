@@ -1,7 +1,6 @@
-# Module <a name="Module"></a>
-## Default
+# Default
 | Name     | Author                              | Description |
 |----------|-------------------------------------|-------------|
 | Calendar | [Achaak](https://github.com/Achaak) |             |
 
-## Other
+# Other
