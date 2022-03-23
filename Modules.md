@@ -1,5 +1,0 @@
-# Default
-| Name     | Author                              | Description                     |
-|----------|-------------------------------------|---------------------------------|
-| Calendar | [Achaak](https://github.com/Achaak) | Gives the current time and date |
-| Devtool| [Achaak](https://github.com/Achaak) | Provides access to several tools to help with development. |
